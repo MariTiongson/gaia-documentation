@@ -80,14 +80,14 @@ evidence:
   grade: B
 - source: https://github.com/garrytan/gstack
   evaluator: unknown
-  updatedAt: '2026-11-01'
+  updatedAt: '2026-12-02'
   date: '2026-06-20'
   type: github-stars-own
   trustNumber: 85.0
   grade: C
   notes: gstack suite repo — 110,930 GitHub stars; design-html is 1 of 42 named skills
     (verified 2026-06-20)
-  stars: 138530
+  stars: 143195
   skillCountInRepo: 42
   sourceStartedAt: '2024-01-01'
 trustMagnitude: 63.73

@@ -89,13 +89,13 @@ evidence:
   grade: B
 - source: https://github.com/garrytan/gstack/stargazers
   evaluator: mbtiongson1
-  updatedAt: '2026-11-01'
+  updatedAt: '2026-12-02'
   date: '2026-06-19'
   type: github-stars-own
   class: A
   notes: 110,930 GitHub stars as of 2026-06-19 (verified via firecrawl validation
     report; mothership with 47 sub-skills, divisor=4)
-  stars: 138530
+  stars: 143195
   skillCountInRepo: 47
   grade: C
 - source: https://www.youtube.com/watch?v=wkv2ifxPpF8
